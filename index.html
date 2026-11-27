@@ -5,16 +5,19 @@ layout: default
   <img src="/assets/me.jpg" alt="Aniketh Malyala" class="avatar">
   <div>
     <h1>Aniketh Malyala</h1>
-    <p>CS @ Yale. Documenting my progress of <em>actually</em> acting on curiosity &amp; learning. Interested in startups, data infra, and the physical world.</p>
+    <p>CS @ Yale | Nominal, Palantir. Documenting my progress of <em>actually</em> acting on curiosity &amp; learning. Interested in startups, data infra, and the physical world.</p>
   </div>
 </header>
 
 <section>
-  <h2>Writing</h2>
+  <h2>Learnings</h2>
   <ul class="posts">
     {% for post in site.posts %}
       <li>
-        <a href="{{ post.url }}">{{ post.title }}</a>
+        <a href="{{ post.url }}">
+          <span class="post-title">{{ post.title }}</span>
+          {% if post.subtitle %}<span class="subtitle">{{ post.subtitle }}</span>{% endif %}
+        </a>
         <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
       </li>
     {% endfor %}

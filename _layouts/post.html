@@ -4,6 +4,7 @@ layout: default
 <nav><a href="/" class="back">← Home</a></nav>
 <article>
   <h1>{{ page.title }}</h1>
+  {% if page.subtitle %}<p class="post-subtitle">{{ page.subtitle }}</p>{% endif %}
   <time class="date" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
   <div class="content">
     {{ content }}

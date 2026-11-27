@@ -79,8 +79,15 @@ h2 {
   border-bottom: 1px solid var(--line);
 }
 .posts li:first-child { border-top: 1px solid var(--line); }
-.posts a { color: var(--text); font-weight: 500; }
-.posts a:hover { color: var(--accent); text-decoration: none; }
+.posts a { color: var(--text); text-decoration: none; }
+.posts .post-title { font-weight: 600; }
+.posts .subtitle {
+  margin-left: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+.posts a:hover .post-title { color: var(--accent); }
 .posts time, .date {
   color: var(--muted);
   font-size: 0.875rem;
@@ -93,6 +100,11 @@ h2 {
 .back:hover { color: var(--accent); text-decoration: none; }
 article { margin-top: 2.5rem; }
 article h1 { font-size: 2rem; }
+.post-subtitle {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+  color: var(--muted);
+}
 .content { margin-top: 2rem; }
 .content h2 {
   font-size: 1.3rem;
